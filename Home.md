@@ -2,21 +2,29 @@ Welcome to the Unicorn wiki!
 
 ### Quick start
 
-- For **Linux** users
+- For **Linux** users:
 
-    ./make.sh
-    sudo ./make.sh
-    ./samples/sample_all.sh
+> sudo apt-get install libglib2.0-dev
+> ./make.sh; sudo ./make.sh
 
-- For **Mac OS X** users
+Then test the samples with:
 
-    ./make.sh
-    sudo ./make.sh
-    ./samples/sample_all.sh
+> ./samples/sample_all.sh
+
+- For **Mac OS X** users:
+
+> brew install pkg-config
+
+> ./make.sh; sudo ./make.sh
+
+Then test the samples with:
+
+> ./samples/sample_all.sh
 
 - For **Python** users (this must be done after installing the core as above)
 
-   cd bindings/python
-   sudo make install
-   ./sample_x86.py
-   ./shellcode.py
+> cd bindings/python; sudo make install
+
+Then test the samples with:
+
+> ./sample_x86.py
