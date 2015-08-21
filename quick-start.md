@@ -1,7 +1,3 @@
-### Quick start to compile/install/run samples
-
----
-
 For **Linux** users:
 
     sudo apt-get install libglib2.0-dev     # install the dependency
