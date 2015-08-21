@@ -1,30 +1,6 @@
 Welcome to the Unicorn wiki!
 
-### Quick start
+- For how to compile/install Unicorn, see [quick start](https://github.com/unicorn-engine/unicorn/wiki/quick-start)
+- For samples in C, see code under https://github.com/unicorn-engine/unicorn/tree/master/samples
+- For samples in Python, see code under https://github.com/unicorn-engine/unicorn/tree/master/bindings/python
 
-- For **Linux** users:
-
-> sudo apt-get install libglib2.0-dev
-> ./make.sh; sudo ./make.sh
-
-Then test the samples with:
-
-> ./samples/sample_all.sh
-
-- For **Mac OS X** users:
-
-> brew install pkg-config
-
-> ./make.sh; sudo ./make.sh
-
-Then test the samples with:
-
-> ./samples/sample_all.sh
-
-- For **Python** users (this must be done after installing the core as above)
-
-> cd bindings/python; sudo make install
-
-Then test the samples with:
-
-> ./sample_x86.py
