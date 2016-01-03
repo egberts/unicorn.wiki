@@ -11,6 +11,6 @@ This list puts together some important features/fixes we want to see in the futu
 - ARM backend support, so Unicorn works on ARM, not just emulate it on X86 as of now (https://github.com/unicorn-engine/unicorn/issues/209)
 - Add `uc_option()` API to customize runtime options (https://github.com/unicorn-engine/unicorn/issues/117)
 - See other issues needed to be solved at https://github.com/unicorn-engine/unicorn/issues
-- Multi-threading support e.g. new APIs emu_create_thread(pointer to initialize the context) and emu_start_all
+- Multi-threading support e.g. new APIs emu_create_thread(pointer to initialize the thread context) and emu_start_all
 
 If you want to see other features supported, feel free to add them here.
