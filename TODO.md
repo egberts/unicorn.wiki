@@ -16,7 +16,3 @@ This list puts together some important features/fixes we want to see in the futu
 If you want to see other features supported, please open new issues to discuss them.
 
 ---
-
-- Multi-threading support e.g. new APIs emu_create_thread(pointer to initialize the thread context) and emu_start_all (added by @McLovi9 ???)
-
-
