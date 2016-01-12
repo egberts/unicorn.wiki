@@ -13,6 +13,6 @@ This list puts together some important features/fixes we want to see in the futu
 - See other issues needed to be solved at https://github.com/unicorn-engine/unicorn/issues
 - Performance: optimize for better performance, especially when hooks are used.
 
-If you want to see other features supported, please open new issues to discuss them.
+If you want to see other features supported, please open [new issues](https://github.com/unicorn-engine/unicorn/issues) to discuss them.
 
 ---
