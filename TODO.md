@@ -16,6 +16,7 @@ This list puts together some important features/fixes we want to see in the futu
 - New API (*uc_option*) to customize engine at runtime (https://github.com/unicorn-engine/unicorn/issues/193)
 - New API (*uc_query*) to query CPU context at runtime (https://github.com/unicorn-engine/unicorn/issues/193)
 - MSVC support: to enable building Unicorn using MS Visual Studio
+- Propagate pthread errors back to `uc_emu_start()` (https://github.com/unicorn-engine/unicorn/issues/400)
 
 If you want to see other features supported, please open [new issues](https://github.com/unicorn-engine/unicorn/issues) to discuss them.
 
