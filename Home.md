@@ -1,3 +1,7 @@
+This wiki is @egberts' sub-fork of unicorn-engine with focus on CMAKE v2.8.
+
+It's a big project due to verification of working with multiple targets.
+
 ### ChangeLog
 
 - Updated [ChangeLog](https://github.com/unicorn-engine/unicorn/wiki/ChangeLog) for the next release.
